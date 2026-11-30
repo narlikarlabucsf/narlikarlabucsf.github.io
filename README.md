@@ -18,6 +18,7 @@ The Narlikar Lab website, built with [Jekyll](https://jekyllrb.com/). GitHub Pag
 | "Join the lab" banner text | `_includes/join-banner.html` (the heading and button text are set where each page includes it) |
 | Menu items | `_data/navigation.yml` |
 | Header, menu and footer (shared by every page) | `_layouts/default.html` |
+| UCSF banner above the menu (logo + link to ucsf.edu) | `_includes/ucsf-banner.html`; logo in `assets/images/ucsf-logo-banner.svg` |
 | Styles / scripts | `assets/css/style.css`, `assets/js/site.js` |
 | Site title, description, base URL | `_config.yml` |
 

@@ -3,6 +3,23 @@
 # (the top paper gets the highest number, the bottom one gets 1).
 # In "authors", wrap lab members in **double asterisks** to show them in bold.
 
+- year: "2026"
+  papers:
+    - title: "Going through the motions; Chromatin organization and dynamics across scales"
+      authors: "**Camille M Moore**, Vijay Ramani, **Geeta J Narlikar**"
+      journal: "Current Opinion in Structural Biology, 101:103404 (2026)"
+      pmid: 42810277
+
+    - title: "Pervasive and programmed nucleosome distortion on single chromatin fibres"
+      authors: "Marty G Yang, Hannah J Richter, Simai Wang, Colin P McNally, **Camille M Moore**, Ali Emadi, Nicole E Harris, Simaron Dhillon, Michela Maresca, Huimin Pan, **Hayden Saunders**, Ruiqiao Yang, Megan S Ostrowski, Erika C Anderson, Elzo de Wit, Jacquelyn J Maher, Yuhong Fan, **Geeta J Narlikar**, Elphège P Nora, Holger Willenbring, Hani Goodarzi, Vijay Ramani"
+      journal: "Nature, 654(8118):513–522 (2026)"
+      pmid: 42056506
+
+    - title: "HP1γ self-assembles and cooperates with KAP1 in repression of long noncoding RNA AI662270 in ESCs"
+      authors: "Nitika Gaurav, Weihua Qin, Karthik Selvam, **Ziling Zhou**, Jiuyang Liu, Yanshuang Yin, Rohit K Singh, Ryan A O'Hara, Zohreh Tavaf, Amarjeet Kumar, Hidetoshi Kono, **Geeta J Narlikar**, Laura A Banaszynski, Heinrich Leonhardt, Tatiana G Kutateladze"
+      journal: "Cell Reports, 45(2):116874 (2026)"
+      pmid: 41575850
+
 - year: "2025"
   papers:
     - title: "HMGB1 deforms nucleosomal DNA to generate a dynamic chromatin environment counteracting the effects of linker histone"
@@ -20,6 +37,11 @@
       journal: "Science, 389(6757):eadr3831 (2025)"
       pmid: 40674492
 
+    - title: "A biochemical screening platform to target chromatin states using condensates as a tool"
+      authors: "**Laura J Hsieh**, **Tracy Lou**, **Muryam A Gourdet**, **Emily Wong**, **Geeta J Narlikar**"
+      journal: "SLAS Discovery, 33:100236 (2025)"
+      pmid: 40306367
+
     - title: "Understanding how genetically encoded tags and crowding agents affect phase separation by heterochromatin protein HP1α"
       authors: "**Ziling Kate Zhou**, Kibeom Hong, Bo Huang and **Geeta J Narlikar**"
       journal: "Cell Rep Methods, 5:101029 (2025); DOI: 10.1016/j.crmeth.2025.101029"
@@ -27,6 +49,11 @@
 
 - year: "2024"
   papers:
+    - title: "Hexasomal particles: consequence or also consequential?"
+      authors: "**Upneet Kaur**, **Elise N Muñoz**, **Geeta J Narlikar**"
+      journal: "Current Opinion in Genetics & Development, 85:102163 (2024)"
+      pmid: 38412564
+
     - title: "Functionalized graphene-oxide grids enable high-resolution cryo-EM structures of the SNF2h-nucleosome complex without crosslinking"
       authors: "**Un Seng Chio**, Eugene Palovcak, Anton A.A. Smith, Henriette Autzen, **Elise N. Muñoz**, Zanlin Yu, Feng Wang, David Agard, Jean-Paul Armache, **Geeta J. Narlikar** and Yifan Cheng"
       journal: "Nature Communications, 15:2225 (2024)"
@@ -39,10 +66,20 @@
       journal: "Nature Structural and Molecular Biology, 30:1571–1581 (2023)"
       pmid: 37696956
 
+    - title: "Catalytic and non-catalytic mechanisms of histone H4 lysine 20 methyltransferase SUV420H1"
+      authors: "Stephen Abini-Agbomson, Kristjan Gretarsson, Rochelle M Shih, **Laura Hsieh**, **Tracy Lou**, Pablo De Ioannes, Nikita Vasilyev, Rachel Lee, Miao Wang, Matthew D Simon, Jean-Paul Armache, Evgeny Nudler, **Geeta Narlikar**, Shixin Liu, Chao Lu, Karim-Jean Armache"
+      journal: "Molecular Cell, 83(16):2872–2883.e7 (2023)"
+      pmid: 37595555
+
     - title: "Reorientation of INO80 on hexasomes reveals basis for mechanistic versatility"
       authors: "**Hao Wu**, **Elise N Muñoz**, **Laura J Hsieh**, **Un Seng Chio**, **Muryam A Gourdet**, **Geeta J Narlikar**, Yifan Cheng"
       journal: "Science, 381(6655):319–324 (2023)"
       pmid: 37384669
+
+    - title: "In diverse conditions, intrinsic chromatin condensates have liquid-like material properties"
+      authors: "Bryan A Gibson, Claudia Blaukopf, **Tracy Lou**, Lifeng Chen, Lynda K Doolittle, Ilya Finkelstein, **Geeta J Narlikar**, Daniel W Gerlich, Michael K Rosen"
+      journal: "Proc. Natl. Acad. Sci. USA, 120(18):e2218085120 (2023)"
+      pmid: 37094140
 
 - year: "2022"
   papers:
@@ -150,6 +187,11 @@
       journal: "Molecular Cell, 73(1):73–83.e6 (2019)"
       pmid: 30415948
 
+    - title: "Visualization and Quantitation of Phase-Separated Droplet Formation by Human HP1α"
+      authors: "**Keenen MM**, **Larson AG**, **Narlikar GJ**"
+      journal: "Methods in Enzymology, 611:51–66 (2018)"
+      pmid: 30471698
+
     - title: "The role of phase separation in heterochromatin formation, function, and regulation"
       authors: "**Larson AG**, **Narlikar GJ**"
       journal: "Biochemistry, 57:2540–2548 (2018)"
@@ -184,6 +226,16 @@
       authors: "**Sinha KK**, Gross JD, **Narlikar GJ**"
       journal: "Science, 355:263 (2017)"
       pmid: 28104838
+
+    - title: "Mechanisms of ATP-Dependent Chromatin Remodeling Motors"
+      authors: "**Zhou CY**, **Johnson SL**, **Gamarra NI**, **Narlikar GJ**"
+      journal: "Annual Review of Biophysics, 45:153–181 (2016)"
+      pmid: 27391925
+
+    - title: "Analysis of Nucleosome Sliding by ATP-Dependent Chromatin Remodeling Enzymes"
+      authors: "**Zhou CY**, **Narlikar GJ**"
+      journal: "Methods in Enzymology, 573:119–135 (2016)"
+      pmid: 27372751
 
     - title: "Nucleosome breathing and remodeling constrain CRISPR-Cas9 function"
       authors: "**Isaac RS**, Jiang F, Doudna JA, Lim WA, **Narlikar GJ**, Almeida R"
@@ -254,6 +306,11 @@
       authors: "**Rowe CE**, **Narlikar GJ**"
       journal: "Biochemistry, 49:9882–9890 (2010)"
       pmid: 20853842
+
+    - title: "A proposal for kinetic proof reading by ISWI family chromatin remodeling motors"
+      authors: "**Narlikar GJ**"
+      journal: "Current Opinion in Chemical Biology, 14(5):660–665 (2010)"
+      pmid: 20833099
 
     - title: "The chromatin remodeller ACF acts as a dimeric motor to space nucleosomes"
       authors: "**Racki LR**, **Yang JG**, Naber N, **Partensky PD**, Acevedo A, Purcell TJ, Cooke R, Cheng Y, **Narlikar GJ**"

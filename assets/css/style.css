@@ -933,3 +933,32 @@
     text-align: center;
     text-decoration: none;
   }
+
+  /* UCSF banner above the menu (_includes/ucsf-banner.html).
+     Navy bar (same as the home page background) with the UCSF logo. It scrolls
+     away; the navy menu below stays pinned to the top. */
+  .ucsf-banner {
+    background: var(--navy);
+    height: 40px;
+    padding: 0 3rem;
+    display: flex;
+    align-items: center;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  }
+  .ucsf-banner a {
+    display: inline-flex;
+    align-items: center;
+    gap: 22px;
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1;
+    text-decoration: none;
+  }
+  .ucsf-banner a:hover span { text-decoration: underline; }
+  .ucsf-banner img { display: block; width: 45px; height: 22px; }
+
+  @media (max-width: 768px) {
+    .ucsf-banner { height: 32px; padding: 0 1rem; }
+    .ucsf-banner a { gap: 14px; font-size: 12px; }
+    .ucsf-banner img { width: 37px; height: 18px; }
+  }

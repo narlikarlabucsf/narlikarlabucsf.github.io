@@ -13,6 +13,8 @@
 <body>
 {%- assign current = site.data.navigation | where: "key", page.nav_key | first %}
 
+{% include ucsf-banner.html %}
+
 <nav>
   <a class="nav-brand" href="{{ '/' | relative_url }}">Narlikar <span>Lab</span></a>
   <div class="nav-dropdown" id="main-dropdown">
