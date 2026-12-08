@@ -12,7 +12,7 @@ description: >-
 # "https://narlikarlab.github.io" or, with a custom domain,
 # "https://narlikarlab.ucsf.edu". GitHub Pages fills this in automatically
 # if it is left empty; it is not used for any links on the pages.
-url: "https://narlikarlabucsf.github.io"
+url: "https://narlikarlab.ucsf.edu"
 
 # The sub-path the site is served from, with a leading slash and no trailing
 # slash. Leave it as "" for a user/organisation site (https://NAME.github.io/)
